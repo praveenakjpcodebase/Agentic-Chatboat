@@ -1,0 +1,8 @@
+
+{
+  "dependencies": ["."],
+  "graphs": {
+    "groq_agent": "./openaiagent.py:agent"
+  },
+  "env": ".env"
+}
