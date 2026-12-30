@@ -4,3 +4,8 @@ langchain-core
 langchain-community
 python-dotenv
 groq
+langchain-groq
+python-dotenv
+langgraph-cli[inmem]
+ipykernel
+streamlit
